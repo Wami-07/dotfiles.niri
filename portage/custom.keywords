@@ -1,0 +1,6 @@
+gui-wm/niri ~amd64
+gui-apps/noctalia-shell ~amd64
+gui-apps/mpvpaper ~amd64
+games-util/opentabletdriver ~amd64
+games-util/steam-launcher ~amd64
+gui-wm/gamescope ~amd64

@@ -1,0 +1,16 @@
+# Wayland & NVIDIA
+x11-drivers/nvidia-drivers wayland
+media-libs/nvidia-vaapi-driver wayland
+gui-wm/niri screencast
+sys-apps/xdg-desktop-portal-gtk wayland
+
+# Audio, Bluetooth & Display Manager
+media-video/pipewire extra
+media-sound/pulseaudio-daemon -daemon
+net-wireless/bluez experimental
+x11-misc/sddm wayland
+
+# Gaming (32-bit ABI required for Steam)
+x11-drivers/nvidia-drivers abi_x86_32
+media-libs/vulkan-loader abi_x86_32
+media-video/pipewire abi_x86_32
